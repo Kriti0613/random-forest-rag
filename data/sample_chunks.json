@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Git basics",
+  "url": "https://example.com/git",
+  "content": "Git is a version control system. Use git init to start a repository, git add to stage changes and git commit to save a snapshot. Use git push to upload commits to a remote such as GitHub."
+ },
+ {
+  "title": "Virtual environments",
+  "url": "https://example.com/venv",
+  "content": "A Python virtual environment keeps each project's packages separate. Create one with python -m venv .venv, activate it, then install packages with pip."
+ },
+ {
+  "title": "HTTP status codes",
+  "url": "https://example.com/http",
+  "content": "HTTP status codes describe the result of a request. 200 means success, 404 means the resource was not found, 429 means too many requests and 500 means a server error."
+ },
+ {
+  "title": "Docker images",
+  "url": "https://example.com/docker",
+  "content": "A Docker image packages an application with its dependencies. A Dockerfile lists the build steps, docker build creates the image and docker run starts a container from it."
+ },
+ {
+  "title": "JSON",
+  "url": "https://example.com/json",
+  "content": "JSON is a text format for structured data made of objects and arrays. In Python, json.loads parses a string and json.dumps turns an object into a string."
+ },
+ {
+  "title": "Web scraping",
+  "url": "https://example.com/scraping",
+  "content": "Web scraping extracts data from web pages. Beautiful Soup parses HTML so you can find elements by tag or class. Check a site's terms and robots.txt before scraping."
+ }
+]
