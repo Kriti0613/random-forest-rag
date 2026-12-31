@@ -2,7 +2,7 @@ import requests
 
 from search import clean, split
 
-TITLES = ["Random forest"]  # add more article titles here
+TITLES = ["Random forest"]  
 
 
 def wiki_chunks():
