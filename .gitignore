@@ -1,0 +1,9 @@
+.env
+.env.*
+__pycache__/
+.pytest_cache/
+.venv/
+.streamlit/secrets.toml
+# course and forum data: add only with permission
+data/chunks.json
+data/embeddings.*
