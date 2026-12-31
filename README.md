@@ -2,7 +2,7 @@
 
 Ask questions about random forests and get answers with cited Wikipedia passages.
 
-**[Live demo](https://tds-assistant.streamlit.app)**
+**[Live demo](https://random-forest-rag.streamlit.app/)**
 
 ## How it works
 1. Fetches the Wikipedia article and splits it into overlapping chunks.
